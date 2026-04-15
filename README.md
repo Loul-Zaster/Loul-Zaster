@@ -1,0 +1,26 @@
+<!-- HEADER BANNER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=9F1A1A&height=250&section=header&text=Loul%20Zaster&fontSize=60&fontAlign=center&fontColor=ffffff" />
+</p>
+<!-- TYPING EFFECT -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&color=9F1A1A&lines=AI+Engineer;AI+Agent+Development" />
+</p>
+<!-- BADGES - OPTIMIZED IN 2 ROWS -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine_Learning-%E2%9C%94%EF%B8%8F-0096FF?style=flat-square&logo=python" />
+  <img src="https://img.shields.io/badge/Deep_Learning-%E2%9C%94%EF%B8%8F-orange?style=flat-square&logo=tensorflow" />
+  <img src="https://img.shields.io/badge/Multi_Agent_Systems-%E2%9C%94%EF%B8%8F-teal?style=flat-square" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Langgraph%2FCrewAI%2FA2A%2FADK-%E2%9C%94%EF%B8%8F-ff69b4?style=flat-square" />
+  <img src="https://img.shields.io/badge/Consensus_Logic-%E2%9C%94%EF%B8%8F-8B0000?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLM_Research_%26_RAG-%E2%9C%94%EF%B8%8F-1E90FF?style=flat-square&logo=notion" />
+</p>
+
+---
+
+<p align="center">🍵 Powered by tea</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=9F1A1A&height=120&section=footer"/>
+</p>
